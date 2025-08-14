@@ -152,7 +152,7 @@ For issues related to:
 
 - **v1.0.0**: Initial release with basic system monitoring
   - Device information display
-  - Memory and storage monitoring  
+  - Memory and storage monitoring
   - Running process listing
   - TV remote navigation support
   - Real-time data updates
